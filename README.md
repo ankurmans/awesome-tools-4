@@ -460,6 +460,7 @@ Labels are applied conservatively. Where a tool's free access is ambiguous, the 
 - [WhisperX](https://github.com/m-bain/whisperX) — Adds word-level timestamps, forced alignment and speaker diarization on top of Whisper. **Open source · Local/offline · local GPU recommended.**
 - [Buzz](https://github.com/chidiwilliams/buzz) — Cross-platform desktop app that transcribes audio and video files with Whisper models. **Open source · downloads models locally.**
 - [Vosk](https://github.com/alphacep/vosk-api) — Lightweight offline speech recognition toolkit for desktop, mobile and embedded devices. **Open source · Local/offline.**
+- [Pepys Transcribe](https://pepys.co/) — Converts audio and video recordings to editable transcripts with timestamps and subtitle exports. **Free credits · 60 minutes once on signup · optional speaker labels use 1.5× credits.**
 - [TurboScribe](https://turboscribe.ai/) — Cloud transcription of audio and video files into text in 98+ languages. **Free · 3 transcripts/day up to 30 minutes each · account required.**
 
 - [MacWhisper](https://macwhisper.com) — Free-forever Mac app that transcribes lectures, videos and meetings locally with Whisper models. **Free tier · Local/offline · Pro unlocks batch transcription and extras.**
